@@ -31,6 +31,8 @@ It would make sense to clone your repository into here (but you can do it somewh
 
 Now you should have the files.
 
+Recommended you have a auxiliary notebook to handle these git procedures as you'll likely need to include some credentials..
+
 ## Additional git operations
 
 First you'll need to get into the repository. e.g.
@@ -42,3 +44,16 @@ First you'll need to get into the repository. e.g.
 Then you should be able to `! git pull` or `! git commit -a` or `! git push ...`
 
 ### Configuration
+
+You might get an error the first time you try to commit.
+
+```
+Run
+
+  git config --global user.email "[you@example.com](mailto:you@example.com)"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository
+```
+https://stackoverflow.com/questions/59454990/how-to-push-from-colab-to-github
